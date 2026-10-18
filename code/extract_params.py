@@ -24,6 +24,11 @@ def extract_ss(vg, id_):
     return float(ss)
 
 
+def extract_dibl(vth_lin, vth_sat):
+    """DIBL = 漏致势垒降低 (mV/V)。"""
+    return abs(vth_lin - vth_sat) * 1000.0
+
+
 def main(path: str = "data/IdVg_sample.csv") -> None:
     csv = Path(path)
     if not csv.exists():
