@@ -1,0 +1,47 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- LaTeX ----
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# ---- 数据与结果（体积大，不进仓库）----
+data/raw/
+data/*.csv
+*.h5
+*.hdf5
+*.mat
+*.vmdk
+*.iso
+results/
+output/
+
+# ---- 办公文件临时项 ----
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 其他 ----
+*.pdf
+!refs/*.pdf
